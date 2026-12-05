@@ -1,5 +1,10 @@
 # N4 - Basic HTTP Server
 
+**Name:** JOFIL OPERANA  
+**Section:** IV-BSIT-B  
+**Activity:** N5 - HTTP Methods and REST API  
+**Date:** December 5, 2026
+
 ## Description
 A simple HTTP server built using Node.js and its built-in HTTP module. It responds to different browser requests depending on the requested URL.
 
